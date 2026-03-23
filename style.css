@@ -1,0 +1,62 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #faf8ef;
+}
+
+h1 {
+    color: #776e65;
+}
+
+#message {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.win {
+    color: green;
+}
+
+.fail {
+    color: red;
+}
+
+/* GRID */
+#grid {
+    width: 220px;
+    height: 220px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin: auto;
+    padding: 10px;
+    background: #bbada0;
+    border-radius: 10px;
+}
+
+#grid div {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+}
+
+/* TILES */
+.tile-0 { background: #cdc1b4; }
+.tile-2 { background: #eee4da; color: #776e65; }
+.tile-4 { background: #ede0c8; color: #776e65; }
+.tile-8 { background: #f2b179; color: white; }
+.tile-16 { background: #f59563; color: white; }
+.tile-32 { background: #f67c5f; color: white; }
+.tile-64 { background: #f65e3b; color: white; }
+.tile-128 { background: #edcf72; color: white; }
+.tile-256 { background: #edcc61; color: white; }
+.tile-512 { background: #edc850; color: white; }
+.tile-1024 { background: #edc53f; color: white; }
+.tile-2048 { background: #edc22e; color: white; }
